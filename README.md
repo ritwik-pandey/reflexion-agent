@@ -43,7 +43,7 @@ The agent uses a graph-based architecture with the following components:
 - **Entry Point**: `draft` node for initial response generation
 - **Processing Nodes**: `execute_tools` and `revise` for refinement
 - **Maximum Iterations**: 2 (configurable)
-- **Chain Components**: First responder and revisor using GPT-4
+- **Chain Components**: First responder and revisor using Groq
 - **Tool Integration**: Tavily Search for web research
 
 ## Environment Variables
